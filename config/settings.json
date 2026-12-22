@@ -1,0 +1,20 @@
+{
+  "cpu_threshold": 80,
+  "ram_threshold": 85,
+  "latency_threshold": 150,
+  "packet_loss_threshold": 20,
+  "disk_threshold": 90,
+
+  "http_timeout_ms": 2000,
+
+  "check_interval": 10,
+  "ai_cooldown": 60,
+
+  "baseline_window": 50,
+
+  "critical_score": 70,
+  "warning_score": 30,
+
+  "enable_baseline_learning": true,
+  "enable_multi_step_recovery": true
+}

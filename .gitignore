@@ -1,0 +1,12 @@
+.env
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+logs/
+checkpoints/
+volumes/
+monitoring/metrics.db
+*.zip
+*.log
+.DS_Store
